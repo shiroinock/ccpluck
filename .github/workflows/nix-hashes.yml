@@ -12,9 +12,9 @@ permissions: {}
 
 jobs:
   hashes:
-    uses: shiroinock/workflows/.github/workflows/nix-hashes.yml@d67fda04025e4ca94303686c401740d374b6e322
+    uses: shiroinock/workflows/.github/workflows/nix-hashes.yml@8383d2b47ca51e2f6500e01a40d1245bb3f38047
     permissions:
       contents: read
     with:
       installables: .#default.pnpmDeps
-      workflows_ref: d67fda04025e4ca94303686c401740d374b6e322 # the same SHA as the uses: line above
+      workflows_ref: 8383d2b47ca51e2f6500e01a40d1245bb3f38047 # the same SHA as the uses: line above
