@@ -1,0 +1,77 @@
+{
+  "lockfile": "./pnpm-lock.yaml",
+  "format": "pnpm-lock.yaml",
+  "weights": {
+    "major": 30,
+    "minor": 3,
+    "patch": 1
+  },
+  "total": 303,
+  "lag": {
+    "major": 3,
+    "minor": 31,
+    "patch": 120
+  },
+  "packages": 4,
+  "outdated": 4,
+  "errors": 0,
+  "libyear": 0.7482544616827642,
+  "rows": [
+    {
+      "name": "@types/node",
+      "package": "@types/node",
+      "kind": "dev",
+      "current": "22.20.5",
+      "latest": "26.6.12",
+      "lag": {
+        "major": 3,
+        "minor": 29,
+        "patch": 115
+      },
+      "score": 292,
+      "libyear": 0.1903956891525338
+    },
+    {
+      "name": "vite",
+      "package": "vite",
+      "kind": "dev",
+      "current": "8.3.8",
+      "latest": "8.4.4",
+      "lag": {
+        "major": 0,
+        "minor": 1,
+        "patch": 4
+      },
+      "score": 7,
+      "libyear": 0.09408101376530535
+    },
+    {
+      "name": "typescript",
+      "package": "typescript",
+      "kind": "dev",
+      "current": "7.0.2",
+      "latest": "7.1.2",
+      "lag": {
+        "major": 0,
+        "minor": 1,
+        "patch": 0
+      },
+      "score": 3,
+      "libyear": 0.4441246799503131
+    },
+    {
+      "name": "vitest",
+      "package": "vitest",
+      "kind": "dev",
+      "current": "5.1.1",
+      "latest": "5.1.2",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 1
+      },
+      "score": 1,
+      "libyear": 0.01965307881461201
+    }
+  ]
+}
